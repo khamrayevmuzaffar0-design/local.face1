@@ -1,0 +1,431 @@
+body{
+    background-color: black;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+
+.header{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    justify-content: space-between;
+}
+
+.header img{
+    width: 150px;
+}
+
+
+.list{
+    display: flex;
+    gap: 50px;
+}
+
+.link{
+    color: white;
+}
+
+.title{
+    color: rgb(255, 157, 0);
+    font-weight: 700;
+}
+
+.one{
+    width: 150px;
+    margin-top: 100px;
+}
+
+.titl{
+    color: rgb(255, 170, 0);
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.two{
+    width: 1050px;
+    margin-top: 35px;
+}
+
+hr{
+    margin-top: 30px;
+}
+
+.sec2 img{
+    width: 1180px;
+    margin-top: 50px;
+}
+
+.st{
+    width: 40px;
+}
+
+.st2{
+    width: 15px;
+    height: 26px;
+}
+
+.sec3 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    align-items: center;
+}
+
+
+.par{
+    color: gray;
+}
+
+.btn{
+    padding: 10px 40px;
+    border-color: white;
+    background: transparent;
+    color: white;
+    border-radius: 10px;
+}
+
+.sec4 img{
+    width: 670px;
+    margin-top: 50px;
+}
+
+.sec4{
+    display: flex;
+    color: white;
+    gap: 50px;
+}
+
+.bor{
+    gap: 20px;
+}
+
+.h3{
+    margin-top: 140px;
+    font-size: 50px;
+    margin-bottom: 100px;
+    font-weight: 100;
+}
+
+.h32{
+    font-size: 50px;
+    font-weight: 100;
+}
+
+.pas{
+    font-size: 15px;
+    margin: 30px;
+}
+
+.imd{
+    width: 1500px;
+    margin-top: 50px;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #111;
+}
+
+.footer {
+    background: linear-gradient(to right, #000000, #1a1a1a);
+    color: #fff;
+    padding: 60px 8%;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.logo {
+    color: #d17842;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.footer-left h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.footer-left p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.newsletter {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    border: none;
+    width: 200px;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #d17842;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: 0.3s;
+}
+
+.newsletter button:hover {
+    background-color: #b35f30;
+}
+
+.social-icons a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #d17842;
+}
+
+.footer-column h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer-bottom hr {
+    border: 0.5px solid #333;
+    margin-bottom: 15px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #888;
+}
+
+
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter {
+        flex-direction: column;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        border-radius: 5px;
+        margin-bottom: 10px;
+    }
+}
+
+.footer{
+    margin-top: 100px;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #111;
+}
+
+.footer {
+    background: linear-gradient(to right, #000000, #1a1a1a);
+    color: #fff;
+    padding: 60px 8%;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.logo {
+    color: #d17842;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.footer-left h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.footer-left p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.newsletter {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    border: none;
+    width: 200px;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #d17842;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: 0.3s;
+}
+
+.newsletter button:hover {
+    background-color: #b35f30;
+}
+
+.social-icons a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #d17842;
+}
+
+.footer-column h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer-bottom hr {
+    border: 0.5px solid #333;
+    margin-bottom: 15px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #888;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter {
+        flex-direction: column;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        border-radius: 5px;
+        margin-bottom: 10px;
+    }
+}
+
+.footer{
+    margin-top: 100px;
+}
